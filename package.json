@@ -13,7 +13,7 @@
     "tail": "wrangler tail"
   },
   "keywords": ["telegram", "bale", "cloudflare-workers", "d1", "sync"],
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240909.0",
     "typescript": "^5.5.4",
